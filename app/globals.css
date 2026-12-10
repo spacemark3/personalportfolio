@@ -2173,8 +2173,8 @@ section {
   margin-inline: auto;
   text-align: left;
   text-wrap: balance;
-  font-size: calc(20px * var(--fs));
-  line-height: 1.8;
+  font-size: calc(14px * var(--fs));
+  line-height: 1.7;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   margin-bottom: clamp(48px, 7vh, 88px);

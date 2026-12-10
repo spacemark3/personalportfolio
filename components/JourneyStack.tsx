@@ -220,7 +220,6 @@ export default function JourneyStack({
                       </span>
                       <span className="spine-when">
                         {e.span}
-                        {chapter.lede && ` · ${chapter.lede}`}
                       </span>
                     </button>
                   </h3>

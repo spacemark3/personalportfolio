@@ -3,7 +3,7 @@ chapter: "tech"
 title: "Sviluppatore software"
 subtitle: "Sviluppo di strumenti gestionali interni per il sistema di test online (TOL)"
 place: "Selexi"
-span: "in corso"
+span: "2025-2026"
 ---
 
 Ho sviluppato funzionalità chiave per facilitare i flussi di produzione e

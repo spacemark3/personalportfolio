@@ -1,8 +1,7 @@
 ---
 eyebrow: "SOFTWARE ARCHITECT / ARTIST / JACK OF ALL TRADES"
 ---
-Software Architect in Milan crafting web applications with PHP, Laravel, and modern front-end frameworks.
+**Software Architect based in Milan**, specialising in the development of web applications using PHP, Laravel, and modern front-end technologies.
 
-Realizing that mastery requires focus, I narrowed my life outside code down to three synergistic pillars: Endurance Training, Art, and Video Editing.
-
-Stepping away from the standard 9–5 gave me the ownership to build a disciplined daily routine around these goals—pushing physical limits toward an Ironman by 30 while honing my creative craft as a visual storyteller.
+Driven by continuous learning and a passion for creativity, I focus my interests around three complementary areas: Programming, Art, and Video Editing.
+Beyond technology, I enjoy learning languages, running, and spending time in nature.
